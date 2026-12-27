@@ -48,11 +48,6 @@ cd test_basicOps
 g++ -std=c++17 basic_ops.cpp testBasicOps.cpp -I. -o testBasicOps.exe
 .\testBasicOps.exe
 
-
-Test_D/:
-
-it is a single file run
-
 test_inv&div/:
 
 cd "test_inv&div"
@@ -60,7 +55,16 @@ g++ -std=c++17 *.cpp -I. -o test_inv_div.exe
 .\test_inv_div.exe
 
 
+
+Test_D/:
+
+it is a single file run
+
+
+
+
 Test_parse&print/:
+  
 it is a single file run
 g++ -std=c++17 *.cpp -I. -o test_parse_print.exe
 .\test_parse_print.exe
